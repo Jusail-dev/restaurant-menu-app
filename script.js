@@ -15,6 +15,7 @@ window.addEventListener("load", () => {
 });
 
 function setupTabs() {
+  console.log("aaaaa")
   const tabs = document.querySelectorAll('.tab');
 
   tabs.forEach(tab => {
