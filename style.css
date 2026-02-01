@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #fefaf6;
+  padding: 20px;
+}
+
+.header-section {
+  background: linear-gradient(to bottom, #fdf6ec, #fff);
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.tab {
+  font-size: 1.1rem;
+  color: #444;
+  cursor: pointer;
+  padding-bottom: 5px;
+}
+
+.tab.active {
+  font-weight: bold;
+  border-bottom: 2px solid #000;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  max-width: 250px;
+  width: 100%;
+  overflow: hidden;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.card .price {
+  color: #000;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.card .description {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+@media (max-width: 600px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
